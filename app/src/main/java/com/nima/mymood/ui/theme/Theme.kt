@@ -278,4 +278,3 @@ fun MyMoodTheme(
         content = content
     )
 }
-
